@@ -901,9 +901,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FlockManager
   sheepPrefab: {fileID: 722006999338924915, guid: e0d083e13d03c4a2e94dcbc7abdccfa5, type: 3}
-  count: 10
-  spawnRadius: 4
-  areaRadius: 8
+  count: 30
+  spawnRadius: 8
+  areaRadius: 12
   player: {fileID: 261008160}
 --- !u!4 &1373175263
 Transform:
