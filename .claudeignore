@@ -1,0 +1,30 @@
+# Claude'un okumasına gerek olmayan, Unity'nin ürettiği büyük/gürültülü dosyalar
+Library/
+Temp/
+Obj/
+Logs/
+Build/
+Builds/
+UserSettings/
+MemoryCaptures/
+Recordings/
+
+*.csproj
+*.sln
+*.slnx
+
+# İkili / büyük asset dosyaları
+*.fbx
+*.png
+*.jpg
+*.psd
+*.tga
+*.wav
+*.mp3
+*.ogg
+*.mp4
+*.unitypackage
+*.dll
+*.so
+
+graphify-out/cache/

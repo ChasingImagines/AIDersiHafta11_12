@@ -1,0 +1,66 @@
+# ---- Unity üretilen klasörler ----
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Asset Store araçları
+/[Aa]ssets/AssetStoreTools*
+
+# Unity 2021+ Burst / Addressables çıktıları
+/[Aa]ssets/[Ss]treamingAssets/aa*
+*_BurstDebugInformation_DoNotShip/
+
+# ---- IDE / çözüm dosyaları (Unity yeniden üretir) ----
+.vs/
+.idea/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+ExportedObj/
+
+# Unity'nin silinen klasörler için ürettiği meta dosyaları
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Crash raporları
+sysinfo.txt
+
+# Build çıktıları
+*.apk
+*.aab
+*.unitypackage
+*.app
+crashlytics-build.properties
+
+# ---- İşletim sistemi ----
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ---- Claude Code / araçlar ----
+.claude/settings.local.json
+graphify-out/cache/
+
+# ---- Gizli bilgiler ----
+.env
+*.env
