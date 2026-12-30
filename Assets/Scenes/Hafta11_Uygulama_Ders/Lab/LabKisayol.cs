@@ -5,6 +5,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 
 public class LabKisayol : MonoBehaviour
 {
@@ -29,6 +30,8 @@ public class LabKisayol : MonoBehaviour
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
     static void Olustur()
     {
+        // Yalnızca 11. hafta sahnesinde: 12. haftada HerdGame yazılarının üstüne biniyor
+        if (SceneManager.GetActiveScene().name != "Hafta11_Uygulama_Ders") return;
         if (Object.FindAnyObjectByType<FlockManager>() == null) return;
         new GameObject("LabKisayol").AddComponent<LabKisayol>();
     }

@@ -10,8 +10,10 @@ public class FlockManager : MonoBehaviour
     public float spawnRadius = 8f;     // koyunlar bu çemberin içinde doğar
     public float areaRadius = 12f;     // bu çemberin dışına çıkan koyun geri döner
     public Transform player;
+    public Transform wolf;   // boş kalabilir: 11. hafta sahnesinde kurt yok
 
     List<Vehicle> sheep = new List<Vehicle>();
+    public List<Vehicle> Sheep => sheep;   // diğer betikler listeye buradan ulaşır
 
     void Start()
     {

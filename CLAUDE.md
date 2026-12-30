@@ -12,7 +12,8 @@ Yapay zeka dersi (Hafta 11-12) için Unity projesi.
 ## Ders bağlamı
 - Ders: Dijital Oyunlarda Yapay Zeka (2026-2027 Güz). Ders materyalleri: `~/Masaüstü/Oyunlarda Yapay Zeka/` (PDF/DOCX/MD notlar, Obsidian kasası)
 - Hafta 11: Sürü davranışı (ayrılma / hizalanma / birleşme) + öncelikli ağırlıklı toplam (`FlockBehaviors.Accumulate`). 30 koyunluk, oyuncudan kaçan sürü. Dönem projesi Görev 4'ün (Sürü) temeli.
-- Hafta 12: Hedef odaklı davranış ve GOAP (Görev 5 – Hırsız temeli). Materyal henüz gelmedi.
+- Hafta 12: "Sürüye Kurt Girdi" uygulaması (Pen / Wolf durum makinesi / HerdGame). Hafta 11 sürüsünün üstüne kurulu; cevaplar `Teslim/Hafta12/`.
+- GOAP (Görev 5 – Hırsız temeli): materyal henüz gelmedi.
 - Kod, ders notundaki dosya yollarını ve isimlerini birebir izler (`Assets/Scenes/HaftaN_Uygulama_Ders/...`). Aynı sınıf adını iki yerde tanımlama (derleme hatası).
 
 ## Klasör yapısı

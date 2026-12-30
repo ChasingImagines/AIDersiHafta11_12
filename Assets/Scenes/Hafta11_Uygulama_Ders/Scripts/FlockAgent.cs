@@ -13,6 +13,7 @@ public class FlockAgent : MonoBehaviour
 
     [Header("Algı")]
     public float panicDistance = 5f;   // oyuncu bundan yakınsa kaç
+    public float wolfPanicDistance = 4f;   // kurt bundan yakınsa kaç
     public float fleeWeight = 1f;
     public float neighborRadius = 3f;
 
@@ -48,6 +49,13 @@ public class FlockAgent : MonoBehaviour
         // Oyuncudan kaç (Flee, panik mesafesinin dışında sıfır döndürür)
         FlockBehaviors.Accumulate(ref total, ref budget,
             SteeringBehaviors.Flee(vehicle, manager.player.position, panicDistance) * fleeWeight);
+
+        // Kurttan kaç: sürü kurallarından önce gelir, bütçeden önce o harcar
+        if (manager.wolf != null)
+        {
+            FlockBehaviors.Accumulate(ref total, ref budget,
+                SteeringBehaviors.Flee(vehicle, manager.wolf.position, wolfPanicDistance) * fleeWeight);
+        }
 
         // 2-4. Sürü kuralları
         FlockBehaviors.Accumulate(ref total, ref budget,
